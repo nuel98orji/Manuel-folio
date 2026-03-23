@@ -1,5 +1,5 @@
-const page = () => {
-	return <div>page</div>;
+const Works = () => {
+	return <div>Works</div>;
 };
 
-export default page;
+export default Works;
